@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Browser Automation Extension",
+  "version": "1.0.0",
+  "description": "Chrome extension for automated form filling with LangGraph agent",
+  "permissions": [
+    "debugger",
+    "tabs",
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Job Agent"
+  }
+}
